@@ -15,7 +15,7 @@
     gimp 
     kdePackages.kdenlive 
     komikku  
-    libreoffice
+    libreoffice-bin
     librewolf 
     mpv 
     newsflash 
