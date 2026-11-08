@@ -22,6 +22,7 @@
       uv # python packages
       vivify # markdown
       yafetch
+      cron
     ];
   };
 }
