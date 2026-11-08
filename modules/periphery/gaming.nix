@@ -13,6 +13,7 @@
       lutris
       prismlauncher
       itch
+      keypunch
     ];
     programs.steam = {
       enable = true;
