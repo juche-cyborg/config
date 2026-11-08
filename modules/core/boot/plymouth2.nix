@@ -1,6 +1,6 @@
 {...}:
   let
-    boot.plymouth {
+    boot.plymouth = {
       enable = true;
       theme = themeCatppuccin;
       themePackages = with pkgs; packageCatppuccin;
@@ -13,7 +13,7 @@
         "splash"
         "plymouth.use-simpledrm"
       ];
-    }
+    };
   in
     # catppuccin
     packageCatppuccin = [(
