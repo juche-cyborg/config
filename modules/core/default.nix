@@ -16,6 +16,5 @@
     ./experimental.nix
     ./malware.nix
     ./sudo.nix
-    ./channels.nix
   ];
 }
