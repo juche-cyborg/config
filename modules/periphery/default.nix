@@ -9,5 +9,6 @@
     ./flatpak.nix
     ./distrobox.nix
     ./apps.nix
+    ./firefox.nix
     ];
 }

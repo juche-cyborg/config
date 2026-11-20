@@ -1,7 +1,7 @@
 {
   imports = [
     ./boot.nix
-    ./plymouth2.nix
+    ./plymouth.nix
     ./kernel.nix
   ];
 }

@@ -23,6 +23,8 @@
       vivify # markdown
       yafetch
       cron
+      wl-clipboard
+      #dmidecode # find hardware information
     ];
   };
 }

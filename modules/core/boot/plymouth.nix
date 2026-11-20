@@ -1,27 +1,23 @@
-{lib, config, pkgs, ... }:
-{
-  options = {
-    imvegan.plymouth = lib.mkOption {
-      type = lib.types.bool;
-      default = true;
-      description = "plymouth, fancy boot screen";
-    };
-  };
+{pkgs, lib, ...}:
+  let
+    # catppuccin
+    packageCatppuccin = [(
+      pkgs.catppuccin-plymouth.override { 
+        variant = "mocha"; 
+      })
+    ];
+    themeCatppuccin = "catppuccin-mocha";
 
-  config = lib.mkIf config.imvegan.plymouth {
-    
-    boot.plymouth.enable = true;
-
-# https://github.com/NixOS/nixpkgs/blob/nixos-26.05/pkgs/by-name/ca/catppuccin-plymouth/package.nix
+    #bgrt
+    themeBgrt = "bgrt";
+    packageBgrt = lib.mkOverride 1501 ""; # sets an empty string that is lower priority than default so I don't have to redefine whatever default is.
+# and i don't have to hash out anything either.
+  in {
     boot.plymouth = {
-      theme = "catppuccin-mocha";
-      themePackages = with pkgs; [(
-        catppuccin-plymouth.override {
-          variant = "mocha"; 
-        })
-      ];
+      enable = true;
+      theme = themeBgrt;
+      themePackages = with pkgs; packageBgrt;
     };
-
     boot = {
       consoleLogLevel = 0;
       initrd.verbose = false;
@@ -31,5 +27,6 @@
         "plymouth.use-simpledrm"
       ];
     };
-  };
-}
+  }
+
+

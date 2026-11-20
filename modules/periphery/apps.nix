@@ -5,10 +5,10 @@
 { pkgs, ... }:
 {
   environment.systemPackages = with pkgs; [
+    #vesktop 
     authenticator    
     ayugram-desktop 
     cozy 
-    #discord 
     foliate 
     fragments  
     freetube 
@@ -16,7 +16,7 @@
     kdePackages.kdenlive 
     komikku  
     libreoffice
-    librewolf 
+    #librewolf 
     mpv 
     newsflash 
     opencode  
