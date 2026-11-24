@@ -1,7 +1,7 @@
 {
   programs.firefox = {
     enable = true;
-    languagePacks = [ "en-US" "es" ];
+    languagePacks = [ "en-US" "es-MX" ];
 
     preferences = {
       #"browser.aboutConfig.showWarning" = false;
