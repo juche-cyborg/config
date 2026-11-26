@@ -119,7 +119,7 @@
        # "gsconnect@andyholmes.github.io"
       ];
       favorite-apps = [
-        "librewolf.desktop"
+        "firefox.desktop"
         "freetube.desktop"
         "info.febvre.Komikku.desktop"
         "io.gitlab.news_flash.NewsFlash.desktop"
