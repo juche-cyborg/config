@@ -26,5 +26,5 @@
   };
 
   #increases battery life
-  #services.autocpu-freq.enable = true;
+  #services.watt.enable = true;
 }
