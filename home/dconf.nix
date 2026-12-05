@@ -108,7 +108,7 @@
     "org/gnome/settings-daemon/plugins/power" = {
       # powerbutton prompts to shutdown
       # works well on laptops with powerbutton integrated into keyboard
-      power-button-action = "nothing";
+      power-button-action = "poweroff";
     };
 
     "org/gnome/shell" = {
