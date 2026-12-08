@@ -14,7 +14,7 @@
       prismlauncher
       itch
       keypunch
-      retroarch
+      retroarch-full
     ];
     programs.steam = {
       enable = true;
