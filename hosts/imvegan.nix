@@ -13,6 +13,7 @@
   };
 
   imvegan = {
-    bootvine.enable = false;
+    bootvine.enable = true;
+    plymouth.enable = false;
   };
 }

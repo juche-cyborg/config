@@ -8,7 +8,7 @@
     };
   };
 
-  config = lib.mkIf config.imvegan.enable {
+  config = lib.mkIf config.imvegan.bootvine.enable {
     services.bootvine.enable = true;
   };
 }
