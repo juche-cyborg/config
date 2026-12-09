@@ -13,5 +13,6 @@
   };
 
   imvegan = {
+    bootvine.enable = false;
   };
 }

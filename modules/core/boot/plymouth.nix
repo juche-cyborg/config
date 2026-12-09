@@ -20,7 +20,6 @@
     };
     boot = {
       consoleLogLevel = 0;
-      # initrd.verbose = false; # deprecated in 26.11
       kernelParams = [
         "quiet"
         "splash"
