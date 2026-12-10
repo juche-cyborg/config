@@ -26,5 +26,5 @@
   };
 
   #increases battery life
-  #services.watt.enable = true;
+  services.watt.enable = true;
 }
