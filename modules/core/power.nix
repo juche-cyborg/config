@@ -1,4 +1,4 @@
-{ ... }:
+{lib,config,...}:
 {
   #turn off suspend for lid close
   services = {
@@ -24,7 +24,21 @@
       hybrid-sleep.enable = false;
     };
   };
+};
 
-  #increases battery life
-  services.watt.enable = true;
-}
+  let
+    cfg = config.imvegan.watt;
+  in {
+    options.imvegan.watt.enable = lib.mkOption {
+      type = lib.types.bool;
+      default = true;
+      description = "increases battery life";
+    };
+
+    config = lib.mkIf cfg.enable {
+      services = {
+        watt.enable = true;
+        power-profiles-daemon.enable = false;
+      };
+    };
+  }
