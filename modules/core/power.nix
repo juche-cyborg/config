@@ -24,21 +24,18 @@
       hybrid-sleep.enable = false;
     };
   };
-};
 
-  let
-    cfg = config.imvegan.watt;
-  in {
-    options.imvegan.watt.enable = lib.mkOption {
-      type = lib.types.bool;
-      default = true;
-      description = "increases battery life";
-    };
+  # watt
+  options.imvegan.watt.enable = lib.mkOption {
+    type = lib.types.bool;
+    default = true;
+    description = "increases battery life";
+  };
 
-    config = lib.mkIf cfg.enable {
-      services = {
-        watt.enable = true;
-        power-profiles-daemon.enable = false;
-      };
+  config = lib.mkIf config.imvegan.watt.enable {
+    services = {
+      watt.enable = true;
+      power-profiles-daemon.enable = false;
     };
-  }
+  };
+}
