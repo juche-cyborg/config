@@ -8,7 +8,7 @@
 
   users.users.imvegan = {
     isNormalUser = true;
-    description = "I'm Vegan";
+    description = "I'm Vegan"; #I'm vegan btw
     extraGroups = [ "networkmanager" "wheel" ];
   };
 
