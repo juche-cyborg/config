@@ -44,14 +44,14 @@
     };
 
     "org/gnome/desktop/screensaver" = {
-      lock-delay = lib.gvariant.mkInt32 30;
+      lock-delay = lib.gvariant.mkUint32 30;
       picture-uri =
         "file:///etc/nixos/home/wallpapers/frieren spell casting.dark.nix.jpg";
     };
     
     #720/60 = 12 minutes
     "org/gnome/desktop/session" = {
-      idle-delay = lib.gvariant.mkInt32 720;
+      idle-delay = lib.gvariant.mkUint32 720;
     };
 
     "org/gnome/desktop/wm/keybindings" = {
