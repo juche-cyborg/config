@@ -21,6 +21,7 @@
     newsflash 
     opencode  
     thunderbird 
+    upscaler
     wordbook 
   ];
 }
