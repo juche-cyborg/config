@@ -19,7 +19,6 @@
     #librewolf 
     mpv 
     newsflash 
-    opencode  
     thunderbird 
     upscaler
     wordbook 
