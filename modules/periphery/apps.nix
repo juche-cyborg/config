@@ -16,7 +16,6 @@
     kdePackages.kdenlive 
     komikku  
     libreoffice
-    #librewolf 
     mpv 
     newsflash 
     thunderbird 
