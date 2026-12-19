@@ -10,5 +10,6 @@
     ./distrobox.nix
     ./apps.nix
     ./firefox.nix
+    ./nix-search-tv.nix
     ];
 }
