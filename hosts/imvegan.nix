@@ -12,6 +12,12 @@
     extraGroups = [ "networkmanager" "wheel" ];
   };
 
+  # Disable if TPM2 disk unlock is enabled (auto-login would bypass the point of it at boot)
+  services.displayManager.autoLogin = {
+    enable = true;
+    user = "imvegan";
+  };
+
   imvegan = {
     bootvine.enable = true;
     plymouth.enable = false;
